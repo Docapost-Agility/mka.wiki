@@ -1,2 +1,5 @@
 ```html
+<body>
+bonjour
+</body>
 ```
