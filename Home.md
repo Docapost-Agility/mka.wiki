@@ -1,3 +1,3 @@
 # MKA WIKI
 
-*[Publish](publish-mka)
+* [Publish](publish-mka)
