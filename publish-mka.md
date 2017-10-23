@@ -2,7 +2,7 @@
 
 `git checkout master`
 
-`npm run pro` to compile`
+`npm run prod`
 
 `git add .`
 
